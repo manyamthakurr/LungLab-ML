@@ -1,0 +1,6 @@
+*.npz
+__pycache__/
+.venv/
+.streamlit/secrets.toml
+.env
+*.log
